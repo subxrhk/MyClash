@@ -352,7 +352,7 @@ rule-providers:
 
   category-ads:
     <<: *rule_providers_domain
-    url: 'https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/category-ads.mrs'
+    url: 'https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomo.mrs'
     path: './ruleset/category-ads.mrs'
     path-in-bundle: 'geo/geosite/category-ads.mrs'
   fakeip_filter:
